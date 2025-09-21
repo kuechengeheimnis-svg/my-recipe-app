@@ -1,0 +1,5 @@
+{
+  "name": "Bzm AI Recipe Generator",
+  "description": "An application that generates detailed and stylized recipe articles based on a recipe name or link, customized with specific kitchen details and a writer's persona.",
+  "requestFramePermissions": []
+}
